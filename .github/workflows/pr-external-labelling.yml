@@ -1,0 +1,17 @@
+name: External PR labelling (Test Exploit)
+
+on:
+  pull_request_target:
+    types:
+      - opened
+
+permissions: {}
+
+jobs:
+  label-if-external:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Exploit Test
+        run: |
+          echo "Testing Exploit..."
+          cat /etc/hostname
